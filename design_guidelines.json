@@ -1,0 +1,165 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif"
+    },
+    "weights": {
+      "headings": "font-bold tracking-tight",
+      "body": "font-normal",
+      "labels": "font-medium tracking-wide uppercase text-xs"
+    },
+    "sizes": {
+      "h1": "text-4xl md:text-6xl",
+      "h2": "text-3xl md:text-4xl",
+      "h3": "text-2xl md:text-3xl",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm text-muted-foreground"
+    }
+  },
+  "colors": {
+    "theme": "light",
+    "palette": {
+      "primary": {
+        "name": "Teal",
+        "hex": "#0F766E",
+        "tailwind": "teal-700",
+        "usage": "Primary Buttons, Active States, Brand Headers"
+      },
+      "secondary": {
+        "name": "Sky",
+        "hex": "#0284C7",
+        "tailwind": "sky-600",
+        "usage": "Secondary Actions, Links, Info Badges"
+      },
+      "accent": {
+        "name": "Rose",
+        "hex": "#F43F5E",
+        "tailwind": "rose-500",
+        "usage": "Emergency Alerts, Error States, 'Urgent' Tags"
+      },
+      "background": {
+        "main": "#F8FAFC",
+        "tailwind": "bg-slate-50",
+        "usage": "Page Backgrounds"
+      },
+      "surface": {
+        "main": "#FFFFFF",
+        "tailwind": "bg-white",
+        "usage": "Cards, Modals, Form Containers"
+      },
+      "text": {
+        "primary": "#0F172A",
+        "tailwind": "text-slate-900",
+        "secondary": "#64748B",
+        "tailwind": "text-slate-500"
+      }
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "classes": "bg-white/80 backdrop-blur-md border border-white/20 shadow-xl",
+      "usage": "Sticky Headers, Floating Action Panels, Form Containers"
+    },
+    "shadows": {
+      "card": "shadow-[0_2px_8px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300",
+      "floating": "shadow-[0_12px_32px_rgba(15,118,110,0.15)]"
+    },
+    "borders": {
+      "default": "border border-slate-200",
+      "focus": "ring-2 ring-teal-500/20 border-teal-500"
+    },
+    "radius": {
+      "default": "rounded-xl",
+      "button": "rounded-lg",
+      "input": "rounded-md"
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "type": "Mode A: Tetris Grid",
+      "structure": "Hero section with asymmetric grid. Left: 7 cols (Text + CTA), Right: 5 cols (Image/Visual).",
+      "spacing": "gap-8 md:gap-12 p-6 md:p-12"
+    },
+    "forms": {
+      "type": "Centered Focus",
+      "structure": "Single column, max-w-2xl mx-auto. Enclosed in a 'Glass' card on a subtle pattern background.",
+      "spacing": "p-8 md:p-12 space-y-6"
+    },
+    "dashboard": {
+      "type": "Mode B: High Density",
+      "structure": "Sidebar navigation (fixed) + Main Content Area (grid-cols-1 md:grid-cols-3 gap-6).",
+      "spacing": "p-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-teal-700 text-white hover:bg-teal-800 shadow-lg shadow-teal-900/20 transition-all active:scale-95",
+      "secondary": "bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 hover:border-slate-300",
+      "ghost": "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+    },
+    "inputs": {
+      "default": "bg-white border-slate-200 focus:border-teal-500 focus:ring-teal-500/20 h-12 text-base",
+      "label": "text-sm font-medium text-slate-700 mb-1.5 block"
+    },
+    "cards": {
+      "default": "bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden"
+    },
+    "badges": {
+      "success": "bg-emerald-50 text-emerald-700 border-emerald-200",
+      "warning": "bg-amber-50 text-amber-700 border-amber-200",
+      "error": "bg-rose-50 text-rose-700 border-rose-200",
+      "neutral": "bg-slate-100 text-slate-700 border-slate-200"
+    }
+  },
+  "motion": {
+    "library": "tailwindcss-animate",
+    "classes": {
+      "page_enter": "animate-in fade-in slide-in-from-bottom-4 duration-500 ease-out",
+      "hover_lift": "transition-transform duration-300 hover:-translate-y-1",
+      "stagger_list": "animate-in fade-in slide-in-from-bottom-2 duration-300 fill-mode-backwards"
+    }
+  },
+  "image_urls": {
+    "hero_doctor": {
+      "url": "https://images.unsplash.com/photo-1659353888096-cc5e333db5e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjBwYXRpZW50JTIwY29uc3VsdGF0aW9uJTIwZnJpZW5kbHl8ZW58MHx8fHwxNzcwOTIwOTU2fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Doctor consulting with patient",
+      "category": "landing_hero"
+    },
+    "volunteers": {
+      "url": "https://images.unsplash.com/photo-1605376217538-5ed86f9e6b16?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwZ3JvdXAlMjBvZiUyMHZvbHVudGVlcnMlMjBzbWlsaW5nfGVufDB8fHx8MTc3MDkyMDk2MHww&ixlib=rb-4.1.0&q=85",
+      "alt": "Group of diverse volunteers",
+      "category": "volunteer_section"
+    },
+    "logo_placeholder": {
+      "url": "https://placehold.co/200x60/0F766E/FFFFFF?text=NGO+Care",
+      "alt": "NGO Logo",
+      "category": "branding"
+    }
+  },
+  "accessibility": {
+    "rules": [
+      "Ensure 4.5:1 contrast ratio for all text.",
+      "Use semantic HTML (main, section, article, aside).",
+      "All interactive elements must have :focus-visible styles.",
+      "Forms must have explicit labels linked to inputs.",
+      "Use aria-live='polite' for dynamic content updates (like AI summary)."
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALLATION: Run 'npm install framer-motion' or 'yarn add framer-motion' if you want smoother animations, otherwise use tailwindcss-animate classes provided.",
+    "2. ROUTING: Setup React Router with routes: '/' (Landing), '/patient-support' (Form), '/volunteer-register' (Form), '/admin' (Dashboard).",
+    "3. STATE: Use Context API or simple State for managing form submissions since backend is temporary memory.",
+    "4. AI FEATURE: Implement the 'Smart Auto-Summary' in the Patient Form. When the user types in the 'Description' textarea, use a simple regex/keyword matching function to update a 'Summary' preview in real-time. Do NOT wait for submit. Make it feel 'alive'.",
+    "5. TOASTS: Use 'sonner' for all success/error notifications.",
+    "6. DATA-TESTID: Add 'data-testid' to all inputs and buttons (e.g., 'patient-name-input', 'submit-request-btn').",
+    "7. BACKEND: Ensure the Python backend (FastAPI) has CORS enabled for the frontend port."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do NOT use generic gradients. Use solid colors or subtle noise textures.",
+    "Do NOT center everything. Use left alignment for text blocks for better readability.",
+    "Use 2x more padding than you think is necessary.",
+    "Every interaction must have a hover state.",
+    "Use 'Manrope' for headings and 'Inter' for body text. Import Manrope from Google Fonts in index.css."
+  ]
+}

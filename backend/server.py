@@ -131,7 +131,7 @@ def generate_ai_summary(description: str, medical_issue: str) -> tuple[str, str]
     # Check for medication support
     if 'medication' in issue_lower or 'medicine' in description_lower:
         if any(keyword in description_lower for keyword in chronic_keywords):
-            return "Chronic condition medication support needed. Regular follow-up required.", "Medium"
+            return "Chronic condition medication support needed. Regular follow-up required.", "Low"
         return "Medication assistance requested. Pharmacy support recommended.", "Low"
     
     # General consultation
